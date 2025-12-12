@@ -1,0 +1,293 @@
+/* ============================
+   Global Base Styles
+   ============================ */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f5f7fb;
+  color: #111827;
+}
+
+/* ============================
+   Header & Navigation
+   ============================ */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 32px;
+  background: linear-gradient(90deg, #0f3c8b, #2563eb);
+  color: white;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Logo Container */
+.logo-placeholder {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white; /* 🔥 로고 내부를 흰색으로 채움 */
+}
+
+.logo-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* 이미지가 박스 안에서 비율 유지하며 축소됨 */
+}
+
+.title-block h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.title-block h2 {
+  margin: 2px 0 0;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.main-nav {
+  display: flex;
+  gap: 16px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  opacity: 0.9;
+  padding: 4px 10px;
+  border-radius: 999px;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.main-nav a:hover {
+  background-color: rgba(15, 23, 42, 0.35);
+  opacity: 1;
+}
+
+/* ============================
+   Layout Container
+   ============================ */
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+/* ============================
+   Hero / Intro Sections
+   ============================ */
+.hero-section {
+  background: white;
+  border-radius: 20px;
+  padding: 24px 24px 20px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 24px;
+}
+
+.hero-section h3 {
+  margin: 0 0 12px;
+  color: #0f3c8b;
+}
+
+.hero-section p {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+.meta-city {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+/* ============================
+   Map Section
+   ============================ */
+.map-section {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 24px 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 24px;
+}
+
+.map-section h3 {
+  margin-top: 0;
+  color: #0f3c8b;
+}
+
+.map-caption {
+  font-size: 13px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+#map {
+  width: 100%;
+  height: 480px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* ============================
+   About Section
+   ============================ */
+.about-section {
+  background: white;
+  border-radius: 20px;
+  padding: 20px 24px 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.about-section h3 {
+  margin-top: 0;
+  color: #0f3c8b;
+}
+
+.about-section p {
+  margin: 6px 0;
+  line-height: 1.7;
+}
+
+/* ============================
+   Generic Image Wrapper
+   ============================ */
+.building-image-wrapper {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.building-image-wrapper img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  max-height: 420px;
+}
+
+/* ============================
+   Footer
+   ============================ */
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* ============================
+   Building Detail – 4 Section Layout
+   ============================ */
+.detail-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.detail-row {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.detail-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.detail-row.full-width {
+  flex-direction: column;
+}
+
+/* Image block */
+.detail-image {
+  flex: 1;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #e5e7eb;
+}
+
+.detail-image img {
+  width: 100%;
+  height: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text block */
+.detail-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.detail-text h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f3c8b;
+}
+
+.detail-text p {
+  margin: 0;
+  line-height: 1.7;
+  font-size: 14px;
+  color: #111827;
+}
+
+/* ============================
+   Responsive Styles
+   ============================ */
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .main-nav {
+    align-self: stretch;
+    justify-content: flex-end;
+  }
+
+  main {
+    padding: 16px 12px 32px;
+  }
+
+  #map {
+    height: 360px;
+  }
+
+  .detail-row,
+  .detail-row.reverse {
+    flex-direction: column;
+  }
+}
+/* Marker Label 스타일 */
+.marker-label {
+  background: rgba(255, 255, 255, 0.85);
+  color: #111827;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.15);
+  font-weight: 500;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Building Detail | ICPA_Architecture_Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-left">
+    <div class="logo-placeholder">
+      <img src="assets/img/icpa_logo.png" alt="ICPA Logo">
+    </div>
+    <div class="title-block">
+      <h1>ICPA_Architecture_Map</h1>
+      <h2>Building Detail</h2>
+    </div>
+  </div>
+
+  <nav class="main-nav">
+    <a href="index.html#hero">Home</a>
+    <a href="index.html#map-section">Map</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Top meta card: name + city -->
+  <section class="hero-section">
+    <h3 id="building-name">Building Name</h3>
+    <p id="building-city" class="meta-city"></p>
+  </section>
+
+  <!-- Detail grid: sections 1~4 will be inserted here by JS -->
+  <section id="detail-grid" class="detail-grid">
+    <!-- JS will generate:
+         row 1: image left + text right
+         row 2: text left + image right
+         row 3: image left + text right
+         row 4: full-width text (no image)
+    -->
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© 2025 ICPA_Architecture_Map</p>
+</footer>
+
+<script src="assets/js/building.js"></script>
+</body>
+</html>

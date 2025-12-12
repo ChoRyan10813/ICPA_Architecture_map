@@ -1,0 +1,100 @@
+[
+  {
+  "id": "seoul_memorial_park",
+  "name": "Seoul Memorial Park",
+  "lat": 37.45223,
+  "lng": 127.04279,
+  "city": "Seoul",
+  "sections": [
+    {
+      "key": "architect_intent",
+      "title": "1. Architect’s Intent & Building Introduction",
+      "text": "Seoul Memorial Park, located near Mt. Cheonggye, serves as a cremation and memorial facility designed to harmonize with its tranquil natural surroundings. Positioned along a forested slope, the building remains visually understated from the outside, blending into the landscape to counter the negative image typically associated with crematoriums. Its architectural concept focuses on being hidden in form but present in experience. With sweeping views toward the city and peaceful mountain atmosphere, the design invites visitors to experience quiet reflection while moving through spaces shaped by natural light, stone, and landscape.",
+      "image": "assets/img/seoul_memorial_1.jpg"
+    },
+    {
+      "key": "zumthor_link",
+      "title": "2. Similarities to Peter Zumthor’s Architecture",
+      "text": "The stone walls and restrained material palette of Seoul Memorial Park strongly reflect Peter Zumthor’s approach to creating buildings that endure both physically and emotionally. Sunlight entering through the Sky Pond transforms the central courtyard into a serene sanctuary—detaching visitors from the secular world, similar to Zumthor’s emphasis on atmosphere. By placing a living garden within a place associated with loss, the architecture provides emotional solace and embodies the belief that architecture must speak directly to human feeling. The space’s quietness, tactile materials, and minimal interventions echo Zumthor’s philosophy of creating experiences that resonate beyond visual form.",
+      "image": "assets/img/seoul_memorial_2.jpg"
+    },
+    {
+      "key": "route_tips",
+      "title": "3. Suggested Route & Travel Tips",
+      "text": "Begin the visit at the understated exterior, which sits low beneath the forest ridge. Proceed inside to encounter the Sky Pond, where sunlight forms gentle reflections across the courtyard. Moving through the corridors illuminated by skylights, follow the path upward to the rooftop trail. From here, you can appreciate the flower-petal-shaped plan of the structure nestled within the mountainside. As this is an active memorial site, maintaining quiet, respecting ongoing ceremonies, and avoiding photography near families is essential.",
+      "image": "assets/img/seoul_memorial_3.jpg"
+    },
+    {
+      "key": "personal_note",
+      "title": "4. Why We Recommend This Place",
+      "text": "Seoul Memorial Park transcends the boundaries of a traditional funeral facility by offering profound emotional comfort through its architecture. The interplay of stone, light, and nature creates a meditative environment that encourages inward reflection. For those seeking respite from the noise of everyday life, this space offers genuine serenity and a rare opportunity to experience how architecture can heal. Its quiet atmosphere and thoughtful design make it a place we deeply recommend."
+    }
+  ]
+  },
+  {
+  "id": "soswaewon",
+  "name": "Soswaewon Garden",
+  "lat": 35.18421,
+  "lng": 127.01221,
+  "city": "Damyang, Jeollanam-do",
+  "sections": [
+    {
+      "key": "architect_intent",
+      "title": "1. Architect’s Intent & Building Introduction",
+      "text": "Soswaewon was created by the Joseon scholar Yang San-bo, who withdrew from public life after the death of his teacher. Seeking a place of purity and contemplation, he built pavilions along a 1,400-pyeong (approx. 4,600 m²) valley, cultivating the surrounding forest while preserving the natural terrain. The name Soswaewon means “clear and pure,” and the garden allows visitors to experience nature with all five senses—through bamboo groves, flowing streams, the scent of earth and flowers, and the sound of wind. Yang San-bo aligned the pavilions with the flow of the valley stream and preserved native trees, creating a space where architecture and nature exist in harmony.",
+      "image": "assets/img/soswaewon_1.jpg"
+    },
+    {
+      "key": "zumthor_link",
+      "title": "2. Connections to Peter Zumthor's Architecture",
+      "text": "Peter Zumthor, a Pritzker Prize–winning architect, is known for his deep respect for the environment and his pursuit of what he calls a “nice ruin,” where buildings age gracefully while retaining beauty and function. His architecture becomes part of the landscape through material honesty, atmospheric depth, and sensitivity to light and sound. Soswaewon reflects this spirit: instead of using nature as a backdrop, the garden incorporates the landscape into the very essence of its architecture. Despite being from vastly different eras, both Zumthor’s works and Soswaewon embrace atmosphere, sensory experience, and harmony with the site.",
+      "image": "assets/img/soswaewon_2.jpg"
+    },
+    {
+      "key": "route_tips",
+      "title": "3. Recommended Route & Travel Tips",
+      "text": "Begin your visit at the bamboo forest path at the entrance, which sets the quiet and immersive tone of the garden. Proceed to Gwangpunggak Pavilion, the symbolic heart of Soswaewon, where you can enjoy the harmony of sound, sight, and scent through the flowing stream and dense forest. Continue toward Jewoljeong Pavilion and explore the pond and the surrounding garden spaces. Resting areas throughout the site allow visitors to sit and appreciate the shifting seasonal landscape. Tip: Visit early morning or late afternoon for fewer visitors and a more serene atmosphere.",
+      "image": "assets/img/soswaewon_3.jpg"
+    },
+    {
+      "key": "personal_note",
+      "title": "4. Reasons for Recommendation",
+      "text": "Soswaewon is captivating for its seamless blend of natural scenery and human craftsmanship. Streams, valleys, pine trees, and maples form a harmonious environment without artificial boundaries, creating different moods each season. Beyond its beauty, Soswaewon represents an essential part of Joseon Dynasty garden culture, offering cultural, historical, and educational value. It is not merely a sightseeing spot but a meaningful place to reflect, observe, and understand traditional Korean aesthetics.",
+      "image": null
+    }
+  ]
+  },
+  {
+  "id": "supungseok_museum",
+  "name": "Supungseok Museum (Water · Wind · Stone Museums)",
+  "lat": 33.30092,
+  "lng": 126.39176,
+  "city": "Jeju Island",
+  "sections": [
+    {
+      "key": "architect_intent",
+      "title": "1. Architect’s Intent & Building Introduction",
+      "text": "Itami Jun’s Water, Wind, and Stone Museums reinterpret three essential elements of Jeju’s nature through distinct spatial experiences. The Water Museum presents a still rectangular courtyard and an open oculus above, allowing light, sky, and reflection to become the content of the space. The Wind Museum offers a dim, timber-lined interior where wind passes through narrow gaps, creating an atmosphere centered on sound and subtle movement. The Stone Museum, shaped by basalt textures and minimal light, resembles a cave—inviting visitors to confront the weight, temperature, and materiality of Jeju’s volcanic earth. Through radical simplicity, these museums position nature itself as the exhibition.",
+      "image": "assets/img/supungseok_1.jpg"
+    },
+    {
+      "key": "zumthor_link",
+      "title": "2. Similarities to Peter Zumthor's Architecture",
+      "text": "These museums share a strong kinship with Peter Zumthor’s architectural ideals, especially in their focus on atmosphere and sensory experience. Rather than highlighting formal aesthetics or ornament, they emphasize material textures, temperature, light, and sound. Their low profiles and restrained material palette allow the buildings to merge quietly with the surrounding Jeju landscape, appearing as though they naturally belong to the site. Each museum cultivates a meditative stillness that echoes Zumthor’s belief in architecture’s invisible forces—elements that shape how a place is truly felt.",
+      "image": "assets/img/supungseok_2.jpg"
+    },
+    {
+      "key": "route_tips",
+      "title": "3. Suggested Route & Travel Tips",
+      "text": "Recommended route: Wind → Stone → Water. Begin at the Wind Museum to awaken your senses through sound and darkness. Move next to the Stone Museum to experience grounding weight and texture. Conclude at the Water Museum, where openness and reflected light provide a serene, contemplative end. The best visiting time is between 3–5 PM, when sunlight creates striking reflections on the water’s surface. For a deeper experience, avoid earphones, pause often instead of taking constant photos, and bring an extra layer since wind can make the temperature feel cooler. Notable photo spots include the Water Museum’s reflections, the Wind Museum’s shadow-framed entrance, and the beam of light from the Stone Museum’s skylight.",
+      "image": "assets/img/supungseok_3.jpg"
+    },
+    {
+      "key": "personal_note",
+      "title": "4. Why We Recommend This Place to Peter Zumthor",
+      "text": "Itami Jun’s trilogy feels like a quiet dialogue with your philosophy—architecture completed by nature. By isolating water, wind, and stone, these museums allow visitors to encounter each element’s essence without distraction. The reflection of light on water, the sound of wind in darkness, and the temperature of stone beneath one’s hand become the true content of the space. This approach resonates deeply with your belief that atmosphere arises from subtle, invisible forces. For that reason, we believe these museums offer a compelling and parallel interpretation of sensory, place-rooted architecture.",
+      "image": null
+    }
+  ]
+  }
+]

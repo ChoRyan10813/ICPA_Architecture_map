@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ICPA_Architecture_Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <div class="logo-placeholder">
+        <img src="assets/img/icpa_logo.png" alt="ICPA Logo" />
+      </div>
+
+      <div class="title-block">
+        <h1>ICPA_Architecture_Map</h1>
+        <h2>Korean Architecture with a Zumthorian Spirit: A Concise Guide</h2>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#hero">Home</a>
+      <a href="#map-section">Map</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Atmosphere · Material · Silence</p>
+        <h3>Tracing Zumthorian Atmosphere in Korean Architecture</h3>
+        <p class="hero-body">
+          This map collects Korean spaces where light, stone, water, and wind are
+          treated not as decoration, but as the very substance of architecture.
+          Each place is read through Peter Zumthor’s ideas of atmosphere and material.
+        </p>
+      </div>
+
+    <!-- Map Section -->
+    <section id="map-section" class="map-section">
+      <div class="section-header">
+        <h3>Map of Selected Sites</h3>
+        <p class="map-caption">
+          Click a marker to open a detailed page for each site.  
+          The focus is not on quantity, but on carefully chosen places.
+        </p>
+      </div>
+      <div id="map"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <h3>About This Project</h3>
+      <p>
+        This guide is the result of a collaborative effort by six students from Incheon POSCO High School (ICPA).
+        During our architecture-related classes, we were introduced to the works of Peter Zumthor and
+        his philosophy of atmosphere, material, and sensory experience. The clarity and depth of his approach left
+        a strong impression on us, and became the starting point for this project.
+      </p>
+      <p>
+        Rather than creating a large database of buildings, we chose to focus on a small number of Korean architectural
+        sites that resonate with Zumthor’s ideas—spaces shaped quietly by light, stone, water, wind, and landscape.
+        Each location was researched, discussed, and curated together as a team, with every member contributing to
+        writing, mapping, visual design, or technical development.
+      </p>
+      <p>
+        This map reflects our shared attempt to observe architecture more slowly and carefully. It is not an expert
+        critique, but a student-made exploration of how certain Korean spaces embody a similar sensitivity to material
+        and atmosphere. We hope it encourages others to visit these places thoughtfully and experience the quiet depth
+        they offer.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 ICPA_Architecture_Map · Non-commercial student project</p>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <!-- Map Script -->
+  <script src="assets/js/map.js"></script>
+</body>
+</html>
